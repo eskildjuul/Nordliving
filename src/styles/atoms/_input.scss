@@ -1,0 +1,31 @@
+@use "../tokens";
+
+.input {
+  width: 100%;
+  height: tokens.$input-height;
+  padding: 0 tokens.$spacing-12;
+  border: tokens.$border-width solid tokens.$color-border;
+  border-radius: tokens.$radius-medium;
+  background-color: tokens.$color-surface;
+  color: tokens.$color-text-primary;
+
+  &:focus {
+    outline: 2px solid tokens.$color-primary;
+    outline-offset: 2px;
+  }
+
+  &:disabled {
+    background-color: tokens.$color-background;
+    color: tokens.$color-text-secondary;
+    cursor: not-allowed;
+  }
+
+  &--error {
+    border-color: tokens.$color-priority-high;
+  }
+
+  &__message {
+    color: tokens.$color-priority-high;
+    font-size: tokens.$font-size-label;
+  }
+}

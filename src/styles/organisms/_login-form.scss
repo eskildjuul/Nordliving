@@ -1,0 +1,15 @@
+@use '../tokens' as *;
+
+.login-form {
+  display: grid;
+  gap: $spacing-16;
+  max-width: 400px;
+  padding: $spacing-16;
+  background: $color-surface;
+  border: $border-width solid $color-border;
+  border-radius: $radius-large;
+
+  &__date {
+    color: $color-text-secondary;
+  }
+}

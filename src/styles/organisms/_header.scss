@@ -1,0 +1,25 @@
+@use '../tokens' as *;
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 72px;
+  padding: 0 $spacing-12;
+  background: $color-surface;
+  border-bottom: $border-width solid $color-border;
+
+  &__logo {
+    color: $color-primary;
+    font-size: $font-size-h2;
+    font-weight: $font-weight-heading;
+  }
+
+  &__employee {
+    display: grid;
+    gap: $spacing-4;
+    text-align: right;
+    color: $color-text-secondary;
+    font-size: $font-size-label;
+  }
+}

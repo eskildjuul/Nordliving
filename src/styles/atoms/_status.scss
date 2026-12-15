@@ -1,0 +1,24 @@
+@use "../tokens";
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: tokens.$spacing-8;
+  color: tokens.$color-text-secondary;
+
+  &--new::before,
+  &--open::before {
+    content: '';
+    width: 8px;
+    height: 8px;
+    border-radius: tokens.$radius-full;
+  }
+
+  &--new::before {
+    background-color: tokens.$color-success;
+  }
+
+  &--open::before {
+    border: tokens.$border-width solid currentColor;
+  }
+}

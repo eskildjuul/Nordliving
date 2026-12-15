@@ -1,0 +1,27 @@
+@use "../tokens";
+
+.nav-item {
+  width: 100%;
+  min-height: tokens.$button-height;
+  padding: tokens.$spacing-8 tokens.$spacing-16;
+  text-align: left;
+  border: none;
+  border-radius: tokens.$radius-medium;
+  background-color: transparent;
+  color: tokens.$color-surface;
+  cursor: pointer;
+
+  &:hover {
+    background-color: rgba(tokens.$color-surface, 0.08);
+  }
+
+  &[aria-current='page'] {
+    background-color: tokens.$color-nav-active;
+    font-weight: tokens.$font-weight-heading;
+  }
+
+  &:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+}

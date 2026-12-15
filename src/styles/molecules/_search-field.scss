@@ -1,0 +1,26 @@
+@use "../tokens";
+
+.search-field {
+  position: relative;
+
+  &__label {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+
+  .icon {
+    position: absolute;
+    left: tokens.$spacing-12;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+    color: tokens.$color-text-secondary;
+  }
+
+  .input {
+    padding-left: tokens.$input-height;
+  }
+}

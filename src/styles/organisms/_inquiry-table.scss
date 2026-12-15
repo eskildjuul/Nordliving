@@ -1,0 +1,19 @@
+@use '../tokens' as *;
+
+.inquiry-table {
+  min-width: 0;
+  overflow-x: auto;
+
+  &__table {
+    width: 100%;
+    border-collapse: collapse;
+    white-space: nowrap;
+
+    thead th {
+      padding: $spacing-12;
+      text-align: left;
+      color: $color-text-secondary;
+      font-size: $font-size-label;
+    }
+  }
+}
