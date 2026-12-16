@@ -6,46 +6,49 @@ interface ReplyEditorProps {
   readOnly?: boolean
   pendingSuggestion?: boolean
   approved?: boolean
-  canSend?: boolean
+  canSend: boolean
   onChange: (value: string) => void
   onAnalyze: () => void
   onSend: () => void
 }
 
 function ReplyEditor({
-  value, readOnly, pendingSuggestion, approved, canSend = true, onChange, onAnalyze, onSend,
+  value, readOnly, pendingSuggestion, approved, canSend, onChange, onAnalyze, onSend,
 }: ReplyEditorProps) {
+  if (readOnly) {
+    return (
+      <section className="reply-editor">
+        <h2>Afsendt svar</h2>
+        <p className="reply-editor__sent">{value}</p>
+      </section>
+    )
+  }
+
   return (
     <section className="reply-editor">
-      <h2 id="reply-heading">{readOnly ? 'Svar til kunden' : '2. Besvar henvendelsen'}</h2>
-      {!readOnly && (
-        <p>Skriv et svar selv, eller anvend AI til at udarbejde et forslag.</p>
-      )}
-      {!readOnly && approved && (
+      <h2>2. Besvar henvendelsen</h2>
+      <p>Skriv et svar selv, eller anvend AI til at udarbejde et forslag.</p>
+      {approved && (
         <p className="reply-editor__confirmation" role="status">
           <Icon name="check" size="small" />
           Forslaget er godkendt. Du kan stadig redigere svaret.
         </p>
       )}
-      {!readOnly && <label htmlFor="customer-reply">Svar til kunden *</label>}
+      <label htmlFor="customer-reply">Svar til kunden *</label>
       <textarea
         id="customer-reply"
-        required={!readOnly}
-        placeholder={readOnly ? undefined : 'Skriv dit svar til kunden her...'}
-        className="reply-editor__text"
-        aria-labelledby={readOnly ? 'reply-heading' : undefined}
+        required
+        placeholder="Skriv dit svar til kunden her..."
+        className="textarea reply-editor__text"
         rows={6}
         value={value}
-        readOnly={readOnly}
         onChange={(event) => onChange(event.target.value)}
       />
-      {!readOnly && <p className="reply-editor__hint">* Obligatoriske felter</p>}
-      {!readOnly && (
-        <div className="reply-editor__actions">
-          <Button variant="ai" disabled={pendingSuggestion} onClick={onAnalyze}>Analysér med AI</Button>
-          <Button onClick={onSend} disabled={pendingSuggestion || !canSend || !value.trim()}>Send svar</Button>
-        </div>
-      )}
+      <p className="reply-editor__hint">* Obligatoriske felter</p>
+      <div className="form-actions">
+        <Button variant="ai" disabled={pendingSuggestion} onClick={onAnalyze}>Analysér med AI</Button>
+        <Button onClick={onSend} disabled={pendingSuggestion || !canSend}>Send svar</Button>
+      </div>
     </section>
   )
 }

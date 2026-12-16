@@ -3,9 +3,8 @@ import Select from './Select'
 import Icon from './Icon'
 import FormField from './FormField'
 import Accordion from './Accordion'
-
-import type { Category, AISuggestion, Guideline, Priority } from '../types/inquiry'
 import { categories, priorities } from '../config/inquiryOptions'
+import type { Category, AISuggestion, Guideline, Priority } from '../types/inquiry'
 
 interface AIAssistancePanelProps {
   guidelines: Guideline[]
@@ -28,7 +27,7 @@ function AIAssistancePanel({
         <h3>Resumé af henvendelse</h3>
         <p>{suggestion.summary}</p>
       </div>
-      <div className="ai-assistance-panel__fields">
+      <div className="form-grid">
         <FormField id="ai-category" label="Foreslået kategori">
           <Select
             id="ai-category"
@@ -54,7 +53,7 @@ function AIAssistancePanel({
       )}
       <FormField id="ai-draft" label="Svarudkast">
         <textarea
-          className="ai-assistance-panel__text"
+          className="textarea ai-assistance-panel__text"
           id="ai-draft"
           rows={8}
           value={suggestion.draft}
@@ -67,7 +66,7 @@ function AIAssistancePanel({
           <p key={item.id}><strong>{item.title}. </strong>{item.description}</p>
         ))}
       </Accordion>
-      <div className="ai-assistance-panel__actions">
+      <div className="form-actions ai-assistance-panel__actions">
         <Button variant="secondary" onClick={onReject}>Afvis forslag</Button>
         <Button variant="ai" onClick={onApprove}>Godkend forslag</Button>
       </div>

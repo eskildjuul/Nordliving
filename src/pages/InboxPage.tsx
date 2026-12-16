@@ -1,11 +1,11 @@
-import Button from '../components/Button'
-import { getInboxResults } from '../utils/getInboxResults'
 import { useState } from 'react'
+import Button from '../components/Button'
 import DashboardLayout from '../templates/DashboardLayout'
 import InboxOverview from '../components/InboxOverview'
 import InboxFilters from '../components/InboxFilters'
 import InquiryTable from '../components/InquiryTable'
 import Accordion from '../components/Accordion'
+import { getInboxResults } from '../utils/getInboxResults'
 import type { Inquiry, Guideline } from '../types/inquiry'
 
 interface InboxPageProps {

@@ -23,7 +23,7 @@ export function getInboxResults(active: Inquiry[], filters: InboxFilters) {
       && (!filters.priority || item.priority === filters.priority)
   })
 
-  // filter har allerede lavet en kopi, så sort ændrer ikke den centrale state.
+  // AI-assisteret kode (Codex): Filtreringen opretter en kopi, så sorteringen bevarer den oprindelige rækkefølge i state.
   return matches.sort((a, b) => {
     if (filters.sort === 'priority' && a.priority !== b.priority) {
       return priorityOrder[a.priority] - priorityOrder[b.priority]

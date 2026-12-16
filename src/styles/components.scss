@@ -50,10 +50,10 @@
   }
 }
 
-.input {
+.input,
+.select__field,
+.textarea {
   width: 100%;
-  height: $input-height;
-  padding: 0 $spacing-12;
   border: $border-width solid $color-border;
   border-radius: $radius-medium;
   background-color: $color-surface;
@@ -63,13 +63,20 @@
     outline: 2px solid $color-primary;
     outline-offset: 2px;
   }
+}
 
-  &:disabled {
-    background-color: $color-background;
-    color: $color-text-secondary;
-    cursor: not-allowed;
-  }
+.input,
+.select__field {
+  height: $input-height;
+  padding: 0 $spacing-12;
+}
 
+.textarea {
+  padding: $spacing-12;
+  resize: vertical;
+}
+
+.input {
   &--error {
     border-color: $color-priority-high;
   }
@@ -87,25 +94,7 @@
   &__field {
     appearance: none;
     display: block;
-    width: 100%;
-    height: $input-height;
-    padding: 0 $spacing-12;
     padding-right: $spacing-24 + $spacing-12;
-    border: $border-width solid $color-border;
-    border-radius: $radius-medium;
-    background-color: $color-surface;
-    color: $color-text-primary;
-
-    &:focus {
-      outline: 2px solid $color-primary;
-      outline-offset: 2px;
-    }
-
-    &:disabled {
-      background-color: $color-background;
-      color: $color-text-secondary;
-      cursor: not-allowed;
-    }
   }
 
   .icon {
@@ -114,10 +103,6 @@
     right: $spacing-12;
     transform: translateY(-50%);
     pointer-events: none;
-  }
-
-  &__field:disabled + .icon {
-    color: $color-text-secondary;
   }
 }
 
@@ -181,11 +166,6 @@
     width: $icon-medium;
     height: $icon-medium;
   }
-
-  &--large {
-    width: $icon-large;
-    height: $icon-large;
-  }
 }
 
 .search-field {
@@ -213,14 +193,22 @@
   }
 }
 
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 160px), 1fr));
+  gap: $spacing-12;
+}
+
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: $spacing-12;
+}
+
 .form-field {
   display: grid;
   gap: $spacing-8;
-
-  &__error {
-    margin-left: $spacing-8;
-    color: $color-priority-high;
-  }
 }
 
 .accordion {

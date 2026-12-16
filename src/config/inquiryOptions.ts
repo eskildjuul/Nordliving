@@ -1,4 +1,4 @@
-import type { Category } from '../types/inquiry'
+import type { Category, Priority } from '../types/inquiry'
 
 const names: Category[] = ['Levering', 'Reklamation', 'Retur', 'Ordre', 'Produkt', 'Andet']
 export const categories = names.map((name) => ({ label: name, value: name }))
@@ -16,3 +16,7 @@ export const statuses = [
 ]
 
 export const activeStatuses = statuses.filter((status) => status.value !== 'closed')
+
+export function getPriorityLabel(priority: Priority) {
+  return priorities.find((option) => option.value === priority)?.label
+}

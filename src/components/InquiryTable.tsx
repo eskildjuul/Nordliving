@@ -1,6 +1,5 @@
-import { formatWaitingTime } from '../utils/formatWaitingTime'
 import InquiryRow from './InquiryRow'
-
+import { formatWaitingTime } from '../utils/formatWaitingTime'
 import type { Inquiry } from '../types/inquiry'
 
 interface InquiryTableProps {

@@ -20,33 +20,11 @@
 
   &__text {
     min-height: 300px;
-    width: 100%;
-    padding: $spacing-12;
-    resize: vertical;
-    border: $border-width solid $color-border;
-    border-radius: $radius-medium;
-    background: $color-surface;
-    color: $color-text-primary;
-
-    &:focus {
-      outline: 2px solid $color-primary;
-      outline-offset: 2px;
-    }
   }
 
   &__actions {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
     padding-top: $spacing-16;
     border-top: $border-width solid $color-accent;
-    gap: $spacing-12;
-  }
-
-  &__fields {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 160px), 1fr));
-    gap: $spacing-12;
   }
 
   &__notice {

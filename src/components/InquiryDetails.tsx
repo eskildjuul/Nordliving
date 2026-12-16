@@ -1,11 +1,11 @@
-import { formatWaitingTime } from '../utils/formatWaitingTime'
-import { getRelevantGuidelines } from '../utils/getGuideline'
 import Select from './Select'
 import Status from './Status'
 import Accordion from './Accordion'
 import FormField from './FormField'
+import { formatWaitingTime } from '../utils/formatWaitingTime'
+import { getRelevantGuidelines } from '../utils/getGuideline'
+import { categories, getPriorityLabel, priorities } from '../config/inquiryOptions'
 import type { Category, Guideline, Inquiry, Priority } from '../types/inquiry'
-import { categories, priorities } from '../config/inquiryOptions'
 
 interface InquiryDetailsProps {
   inquiry: Inquiry
@@ -45,28 +45,39 @@ function InquiryDetails({ inquiry, guidelines, onChange }: InquiryDetailsProps) 
             Kontrollér den foreløbige kategori og prioritet, og ret dem efter behov.
           </p>
         )}
-        <div className="inquiry-details__fields">
-          <FormField id="case-category" label={closed ? 'Kategori' : 'Kategori *'}>
-            <Select
-              disabled={closed}
-              required={!closed}
-              id="case-category"
-              value={inquiry.category}
-              options={categories}
-              onChange={(value) => onChange({ ...inquiry, category: value as Category })}
-            />
-          </FormField>
-          <FormField id="case-priority" label={closed ? 'Prioritet' : 'Prioritet *'}>
-            <Select
-              disabled={closed}
-              required={!closed}
-              id="case-priority"
-              value={inquiry.priority}
-              options={priorities}
-              onChange={(value) => onChange({ ...inquiry, priority: value as Priority })}
-            />
-          </FormField>
-        </div>
+        {closed ? (
+          <div className="form-grid">
+            <div>
+              <h3>Kategori</h3>
+              <p>{inquiry.category}</p>
+            </div>
+            <div>
+              <h3>Prioritet</h3>
+              <p>{getPriorityLabel(inquiry.priority)}</p>
+            </div>
+          </div>
+        ) : (
+          <div className="form-grid">
+            <FormField id="case-category" label="Kategori *">
+              <Select
+                required
+                id="case-category"
+                value={inquiry.category}
+                options={categories}
+                onChange={(value) => onChange({ ...inquiry, category: value as Category })}
+              />
+            </FormField>
+            <FormField id="case-priority" label="Prioritet *">
+              <Select
+                required
+                id="case-priority"
+                value={inquiry.priority}
+                options={priorities}
+                onChange={(value) => onChange({ ...inquiry, priority: value as Priority })}
+              />
+            </FormField>
+          </div>
+        )}
       </section>
     </>
   )

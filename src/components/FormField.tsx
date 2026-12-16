@@ -4,16 +4,12 @@ interface FormFieldProps {
   label: string
   id: string
   children: ReactNode
-  error?: string
 }
 
-function FormField({ label, id, children, error }: FormFieldProps) {
+function FormField({ label, id, children }: FormFieldProps) {
   return (
     <div className="form-field">
-      <label htmlFor={id}>
-        {label}
-        {error && <span className="form-field__error" role="alert">{error}</span>}
-      </label>
+      <label htmlFor={id}>{label}</label>
       {children}
     </div>
   )

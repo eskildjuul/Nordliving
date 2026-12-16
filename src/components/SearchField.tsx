@@ -5,11 +5,11 @@ import Icon from './Icon'
 interface SearchFieldProps {
   value: string
   onChange: (value: string) => void
-  placeholder?: string
 }
 
-function SearchField({ value, onChange, placeholder = 'Søg efter kunde eller emne' }: SearchFieldProps) {
+function SearchField({ value, onChange }: SearchFieldProps) {
   const id = useId()
+  const placeholder = 'Søg efter kunde eller emne'
 
   return (
     <div className="search-field">

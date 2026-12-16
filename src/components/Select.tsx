@@ -5,11 +5,10 @@ interface SelectProps {
   value: string
   options: { label: string; value: string }[]
   onChange: (value: string) => void
-  disabled?: boolean
   required?: boolean
 }
 
-function Select({ id, value, options, onChange, disabled, required }: SelectProps) {
+function Select({ id, value, options, onChange, required }: SelectProps) {
   return (
     <div className="select">
       <select
@@ -17,7 +16,6 @@ function Select({ id, value, options, onChange, disabled, required }: SelectProp
         id={id}
         value={value}
         onChange={(event) => onChange(event.target.value)}
-        disabled={disabled}
         required={required}
       >
         {options.map((option) => (

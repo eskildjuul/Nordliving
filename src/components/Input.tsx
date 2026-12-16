@@ -4,11 +4,10 @@ interface InputProps {
   placeholder?: string
   type?: string
   onChange: (value: string) => void
-  disabled?: boolean
   error?: string
 }
 
-function Input({ id, value, placeholder, type = 'text', onChange, disabled, error }: InputProps) {
+function Input({ id, value, placeholder, type = 'text', onChange, error }: InputProps) {
   return (
     <>
       <input
@@ -18,7 +17,6 @@ function Input({ id, value, placeholder, type = 'text', onChange, disabled, erro
         placeholder={placeholder}
         type={type}
         onChange={(event) => onChange(event.target.value)}
-        disabled={disabled}
         aria-invalid={Boolean(error)}
         aria-describedby={error ? `${id}-error` : undefined}
       />

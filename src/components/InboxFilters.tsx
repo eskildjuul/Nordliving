@@ -1,7 +1,6 @@
 import Select from './Select'
 import FormField from './FormField'
 import SearchField from './SearchField'
-
 import { categories, priorities, activeStatuses } from '../config/inquiryOptions'
 
 interface InboxFiltersProps {

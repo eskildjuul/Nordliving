@@ -8,13 +8,12 @@ const icons = { alert, check, 'chevron-down': chevronDown, inbox, search }
 
 interface IconProps {
   name: keyof typeof icons
-  size?: 'small' | 'medium' | 'large'
+  size?: 'small' | 'medium'
 }
 
 function Icon({ name, size = 'medium' }: IconProps) {
   const className = `icon icon--${size}`
 
-  // Disse ikoner arver forskellige farver fra de komponenter, der viser dem.
   if (name === 'check' || name === 'chevron-down') {
     return (
       <svg className={className} viewBox="0 0 24 24" aria-hidden="true">

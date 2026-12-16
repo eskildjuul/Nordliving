@@ -1,10 +1,10 @@
 import { useEffect, useState } from 'react'
-import { canSendReply } from '../utils/canSendReply'
 import InquiryLayout from '../templates/InquiryLayout'
 import CustomerDetails from '../components/CustomerDetails'
 import InquiryDetails from '../components/InquiryDetails'
 import ReplyEditor from '../components/ReplyEditor'
 import AIAssistancePanel from '../components/AIAssistancePanel'
+import { canSendReply } from '../utils/canSendReply'
 import type { AISuggestion, Inquiry, Guideline } from '../types/inquiry'
 
 interface InquiryPageProps {
@@ -17,7 +17,9 @@ interface InquiryPageProps {
   onBack: () => void
 }
 
-function InquiryPage({ employeeNumber, onLogout, selected, guidelines, onChange, onSend, onBack }: InquiryPageProps) {
+function InquiryPage({
+  employeeNumber, onLogout, selected, guidelines, onChange, onSend, onBack,
+}: InquiryPageProps) {
   const closed = selected.status === 'closed'
   const [suggestion, setSuggestion] = useState<AISuggestion | null>(null)
   const [analyzing, setAnalyzing] = useState(false)
@@ -25,6 +27,7 @@ function InquiryPage({ employeeNumber, onLogout, selected, guidelines, onChange,
   const [feedback, setFeedback] = useState('')
   const pending = analyzing || suggestion !== null
 
+  // AI-assisteret kode (Codex): Simuleret AI-analyse viser et foruddefineret forslag efter en kort pause.
   useEffect(() => {
     if (!analyzing || closed) return
 
@@ -47,6 +50,7 @@ function InquiryPage({ employeeNumber, onLogout, selected, guidelines, onChange,
     setAnalyzing(true)
   }
 
+  // AI-assisteret kode (Codex): Godkendelse opdaterer sagen. Afvisning fjerner kun forslaget.
   function approveSuggestion() {
     if (closed || !suggestion) return
     onChange({
@@ -61,7 +65,8 @@ function InquiryPage({ employeeNumber, onLogout, selected, guidelines, onChange,
 
   return (
     <InquiryLayout
-      employeeNumber={employeeNumber} onLogout={onLogout}
+      employeeNumber={employeeNumber}
+      onLogout={onLogout}
       caseNumber={selected.id}
       backLabel={closed ? 'Tilbage til afsluttede sager' : 'Tilbage til indbakken'}
       onBack={onBack}

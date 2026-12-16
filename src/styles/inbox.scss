@@ -54,7 +54,7 @@
     font-weight: $font-weight-heading;
     cursor: pointer;
 
-    // Udvid knappens klikområde til hele rækken.
+  
     &::after {
       content: '';
       position: absolute;

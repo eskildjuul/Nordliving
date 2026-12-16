@@ -1,8 +1,7 @@
+import { useState } from 'react'
 import Button from './Button'
 import Input from './Input'
 import FormField from './FormField'
-
-import { useState } from 'react'
 
 interface LoginFormProps {
   onLogin: (employeeNumber: string) => void

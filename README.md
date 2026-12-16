@@ -55,9 +55,12 @@ for at vende tilbage til velkomstsiden med de oprindelige data.
 - `public/data/inquiries.json` indeholder fiktive kunder, ordrer, henvendelser, svar og faste, simulerede AI-forslag.
 - `public/data/guidelines.json` indeholder seks interne retningslinjer.
 
-Ved opstart kalder `App.tsx` indlæsningsfunktionerne i `src/api/` fra
-`useEffect`. Funktionerne bruger `fetch` og `async/await` til at hente JSON-filerne.
-`App.tsx` gemmer data i central React-state og sender dem videre gennem props.
+Ved opstart kalder `App.tsx` funktionen `loadNordLivingData` fra `useEffect`.
+Den fælles funktion `readJson` henter begge filer parallelt med `fetch` og
+`Promise.all`. Indlæsningen kontrollerer bl.a. obligatoriske oplysninger,
+gyldige kategorier, prioriteter og statusser samt unikke sagsnumre.
+`App.tsx` gemmer de validerede data i React-state eller viser en fejl,
+hvis en af filerne ikke kan hentes eller valideres.
 
 Ændringer i en sag og medarbejderens svar gemmes i React-state via callbacks.
 Et AI-forslag redigeres lokalt i `InquiryPage`, indtil medarbejderen godkender det.
@@ -66,10 +69,10 @@ JSON-filerne ændres aldrig af brugerens handlinger. Der bruges hverken
 
 ## Projektstruktur
 
-| Mappe | Ansvar |
+| Sti | Ansvar |
 |---|---|
 | `src/` | `main.tsx` starter React. `App.tsx` styrer navigation og fælles data. |
-| `src/api/` | Indlæsning og kontrol af JSON-data |
+| `src/api/loadNordLivingData.ts` | Indlæsning og kontrol af JSON-data |
 | `src/assets/icons/` | SVG-ikoner til den fælles `Icon`-komponent |
 | `src/components/` | Genanvendelige komponenter til formularer, navigation, indbakke og sager |
 | `src/config/` | Valgmuligheder for kategori, prioritet og status |
