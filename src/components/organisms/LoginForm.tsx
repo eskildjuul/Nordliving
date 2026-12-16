@@ -10,23 +10,31 @@ interface LoginFormProps {
 
 function LoginForm({ onLogin }: LoginFormProps) {
   const [number, setNumber] = useState('')
-  const date = new Date().toLocaleDateString('da-DK', { dateStyle: 'full' })
+  const validNumber = /^[0-9]+$/.test(number)
+  const today = new Date().toLocaleDateString('da-DK', { dateStyle: 'full' })
+  const date = today.charAt(0).toUpperCase() + today.slice(1)
 
   return (
     <form
       className="login-form"
       onSubmit={(event) => {
         event.preventDefault()
-        if (number.trim()) onLogin(number.trim())
+        if (validNumber) onLogin(number)
       }}
     >
       <h2>Velkommen</h2>
       <p className="login-form__date">{date}</p>
       <p>Indtast dit personalenummer for at åbne dit arbejdsområde.</p>
       <FormField id="employee-number" label="Personalenummer">
-        <Input id="employee-number" value={number} onChange={setNumber} />
+        <Input
+          id="employee-number"
+          placeholder="Indtast personalenummer"
+          value={number}
+          onChange={setNumber}
+          error={number && !validNumber ? 'Brug kun tal i personalenummeret.' : undefined}
+        />
       </FormField>
-      <Button type="submit" disabled={!number.trim()}>Log ind</Button>
+      <Button type="submit" disabled={!validNumber}>Log ind</Button>
     </form>
   )
 }

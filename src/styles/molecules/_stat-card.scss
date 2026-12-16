@@ -12,8 +12,19 @@
     font-weight: tokens.$font-weight-label;
   }
 
-  &__value {
+  &__row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
     margin-top: tokens.$spacing-8;
+  }
+
+  &__indicator {
+    display: flex;
+    color: tokens.$color-text-secondary;
+  }
+
+  &__value {
     color: tokens.$color-primary;
     font-size: tokens.$font-size-h1;
     font-weight: tokens.$font-weight-heading;

@@ -28,5 +28,13 @@
 @use './organisms/reply-editor';
 @use './organisms/ai-assistance-panel';
 
-// Midlertidig komponentoversigt
-@use './preview';
+// Templates
+@use './templates/login-layout';
+@use './templates/dashboard-layout';
+@use './templates/inquiry-layout';
+
+// Pages
+@use './pages/login-page';
+@use './pages/inbox-page';
+@use './pages/inquiry-page';
+@use './pages/component-preview';

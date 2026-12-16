@@ -1,0 +1,10 @@
+@use '../tokens' as *;
+
+.login-page .login-form {
+  padding: $spacing-32;
+  gap: $spacing-24;
+
+  h2 {
+    color: $color-primary;
+  }
+}

@@ -1,0 +1,58 @@
+@use '../tokens' as *;
+
+.inquiry-layout {
+  min-height: 100vh;
+  background: $color-background;
+
+  &__workspace {
+    padding: $spacing-24;
+  }
+
+  &__nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: $spacing-24;
+    margin-bottom: $spacing-24;
+    color: $color-primary;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: minmax(240px, 300px) minmax(0, 1fr);
+    gap: $spacing-16;
+    align-items: start;
+
+    > * {
+      min-width: 0;
+    }
+
+    &--ai {
+      grid-template-columns: minmax(240px, 22%) minmax(0, 1fr) minmax(370px, 32%);
+    }
+  }
+
+  @media (max-width: 1024px) {
+    &__grid--ai {
+      grid-template-columns: 240px minmax(0, 1fr);
+
+      > :last-child {
+        grid-column: 2;
+      }
+    }
+  }
+
+  @media (max-width: 720px) {
+    &__workspace {
+      padding: $spacing-16;
+    }
+
+    &__grid {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    &__grid--ai > :last-child {
+      grid-column: 1;
+    }
+  }
+}

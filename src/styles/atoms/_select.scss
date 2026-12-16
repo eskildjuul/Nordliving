@@ -1,22 +1,42 @@
 @use "../tokens";
 
 .select {
+  position: relative;
   width: 100%;
-  height: tokens.$input-height;
-  padding: 0 tokens.$spacing-12;
-  border: tokens.$border-width solid tokens.$color-border;
-  border-radius: tokens.$radius-medium;
-  background-color: tokens.$color-surface;
-  color: tokens.$color-text-primary;
 
-  &:focus {
-    outline: 2px solid tokens.$color-primary;
-    outline-offset: 2px;
+  &__field {
+    appearance: none;
+    display: block;
+    width: 100%;
+    height: tokens.$input-height;
+    padding: 0 tokens.$spacing-12;
+    padding-right: tokens.$spacing-24 + tokens.$spacing-12;
+    border: tokens.$border-width solid tokens.$color-border;
+    border-radius: tokens.$radius-medium;
+    background-color: tokens.$color-surface;
+    color: tokens.$color-text-primary;
+
+    &:focus {
+      outline: 2px solid tokens.$color-primary;
+      outline-offset: 2px;
+    }
+
+    &:disabled {
+      background-color: tokens.$color-background;
+      color: tokens.$color-text-secondary;
+      cursor: not-allowed;
+    }
   }
 
-  &:disabled {
-    background-color: tokens.$color-background;
+  .icon {
+    position: absolute;
+    top: 50%;
+    right: tokens.$spacing-12;
+    transform: translateY(-50%);
+    pointer-events: none;
+  }
+
+  &__field:disabled + .icon {
     color: tokens.$color-text-secondary;
-    cursor: not-allowed;
   }
 }

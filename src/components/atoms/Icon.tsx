@@ -1,5 +1,5 @@
 interface IconProps {
-  name: 'search' | 'chevron-down' | 'check' | 'alert'
+  name: 'search' | 'chevron-down' | 'check' | 'alert' | 'inbox'
   size?: 'small' | 'medium' | 'large'
 }
 
@@ -23,6 +23,9 @@ function Icon({ name, size = 'medium' }: IconProps) {
       )}
       {name === 'chevron-down' && <path d="M6 9l6 6 6-6" />}
       {name === 'check' && <path d="M4 12l5 5L20 6" />}
+      {name === 'inbox' && (
+        <path d="M3 13l4-8h10l4 8v6H3z M3 13h5l2 3h4l2-3h5" />
+      )}
       {name === 'alert' && (
         <>
           <path d="M12 3L2 21h20L12 3Z" />

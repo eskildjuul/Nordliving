@@ -1,3 +1,4 @@
+import { formatWaitingTime } from '../../utils/formatWaitingTime'
 import InquiryRow from '../molecules/InquiryRow'
 
 import type { Inquiry } from '../../types/inquiry'
@@ -26,7 +27,7 @@ function InquiryTable({ inquiries, onOpen }: InquiryTableProps) {
               subject={inquiry.subject}
               category={inquiry.category}
               priority={inquiry.priority}
-              waitingTime={inquiry.waitingTime}
+              waitingTime={inquiry.status === 'closed' ? '—' : formatWaitingTime(inquiry.receivedAt)}
               status={inquiry.status}
               onClick={() => onOpen(inquiry.id)}
             />

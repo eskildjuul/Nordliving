@@ -1,8 +1,11 @@
+import Button from '../atoms/Button'
+
 interface HeaderProps {
   employeeNumber: string
+  onLogout: () => void
 }
 
-function Header({ employeeNumber }: HeaderProps) {
+function Header({ employeeNumber, onLogout }: HeaderProps) {
   return (
     <header className="header">
       <strong className="header__logo">NordLiving</strong>
@@ -10,6 +13,7 @@ function Header({ employeeNumber }: HeaderProps) {
         <strong>Kundeservice</strong>
         <span>Personalenr. {employeeNumber}</span>
       </div>
+      <Button variant="secondary" onClick={onLogout}>Log af</Button>
     </header>
   )
 }

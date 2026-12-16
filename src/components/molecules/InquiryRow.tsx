@@ -1,11 +1,11 @@
 import PriorityBadge from '../atoms/PriorityBadge'
 import Status from '../atoms/Status'
-import type { Priority, InquiryStatus } from '../../types/inquiry'
+import type { Category, Priority, InquiryStatus } from '../../types/inquiry'
 
 interface InquiryRowProps {
   customerName: string
   subject: string
-  category: string
+  category: Category
   priority: Priority
   waitingTime: string
   status: InquiryStatus

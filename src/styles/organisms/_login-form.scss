@@ -9,6 +9,11 @@
   border: $border-width solid $color-border;
   border-radius: $radius-large;
 
+  > h2,
+  > p {
+    text-align: center;
+  }
+
   &__date {
     color: $color-text-secondary;
   }

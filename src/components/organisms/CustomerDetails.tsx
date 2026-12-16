@@ -6,11 +6,10 @@ interface CustomerDetailsProps {
   orderNumber: string
   orderDetails: string
   history: string
-  guidelines: string
 }
 
 function CustomerDetails({
-  name, email, orderNumber, orderDetails, history, guidelines,
+  name, email, orderNumber, orderDetails, history,
 }: CustomerDetailsProps) {
   return (
     <section className="customer-details">
@@ -19,7 +18,6 @@ function CustomerDetails({
       <p>Ordrenummer {orderNumber}</p>
       <Accordion title="Ordreoplysninger">{orderDetails}</Accordion>
       <Accordion title="Tidligere henvendelser">{history}</Accordion>
-      <Accordion title="Retningslinjer">{guidelines}</Accordion>
     </section>
   )
 }

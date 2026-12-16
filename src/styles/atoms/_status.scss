@@ -15,7 +15,7 @@
   }
 
   &--new::before {
-    background-color: tokens.$color-success;
+    background-color: tokens.$color-status-new;
   }
 
   &--open::before {

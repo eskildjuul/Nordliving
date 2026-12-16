@@ -4,7 +4,20 @@
   display: grid;
   gap: $spacing-16;
 
+  &__hint {
+    color: $color-text-secondary;
+    font-size: $font-size-label;
+  }
+
+  &__confirmation {
+    display: flex;
+    align-items: center;
+    gap: $spacing-8;
+    color: $color-success;
+  }
+
   &__text {
+    min-height: 240px;
     width: 100%;
     padding: $spacing-12;
     resize: vertical;
@@ -22,6 +35,7 @@
   &__actions {
     display: flex;
     flex-wrap: wrap;
+    justify-content: space-between;
     gap: $spacing-12;
   }
 }

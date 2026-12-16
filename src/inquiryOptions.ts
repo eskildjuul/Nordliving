@@ -1,8 +1,7 @@
-export const categories = [
-  { label: 'Levering', value: 'Levering' },
-  { label: 'Retur', value: 'Retur' },
-  { label: 'Ordre', value: 'Ordre' },
-]
+import type { Category } from './types/inquiry'
+
+const names: Category[] = ['Levering', 'Reklamation', 'Retur', 'Ordre', 'Produkt', 'Andet']
+export const categories = names.map((name) => ({ label: name, value: name }))
 
 export const priorities = [
   { label: 'Høj', value: 'high' },
@@ -15,3 +14,5 @@ export const statuses = [
   { label: 'Under behandling', value: 'open' },
   { label: 'Afsluttet', value: 'closed' },
 ]
+
+export const activeStatuses = statuses.filter((status) => status.value !== 'closed')

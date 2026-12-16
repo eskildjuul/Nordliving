@@ -3,9 +3,10 @@
 .header {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  height: 72px;
-  padding: 0 $spacing-12;
+  flex-wrap: wrap;
+  gap: $spacing-12;
+  min-height: 72px;
+  padding: 0 $spacing-24;
   background: $color-surface;
   border-bottom: $border-width solid $color-border;
 
@@ -18,6 +19,8 @@
   &__employee {
     display: grid;
     gap: $spacing-4;
+    margin-left: auto;
+    overflow-wrap: anywhere;
     text-align: right;
     color: $color-text-secondary;
     font-size: $font-size-label;

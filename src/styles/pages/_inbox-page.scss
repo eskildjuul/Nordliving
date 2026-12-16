@@ -1,0 +1,21 @@
+@use '../tokens' as *;
+
+.inbox-page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: $spacing-16;
+
+  &__intro {
+    color: $color-text-secondary;
+  }
+
+  &__card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: $spacing-24;
+    background: $color-surface;
+    border: $border-width solid $color-border;
+    border-radius: $radius-large;
+    padding: $spacing-16;
+  }
+}

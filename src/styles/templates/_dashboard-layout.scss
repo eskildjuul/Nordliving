@@ -1,0 +1,33 @@
+@use '../tokens' as *;
+
+.dashboard-layout {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  min-height: 100vh;
+  background: $color-background;
+
+  &__body {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+
+  &__workspace {
+    padding: $spacing-32;
+    min-width: 0;
+  }
+
+  @media (max-width: 760px) {
+    &__body {
+      grid-template-columns: minmax(0, 1fr);
+      grid-template-rows: auto 1fr;
+    }
+
+    .sidebar {
+      width: 100%;
+    }
+
+    &__workspace {
+      padding: $spacing-16;
+    }
+  }
+}

@@ -1,0 +1,187 @@
+[
+  {
+    "id": "NL-1042",
+    "customerName": "Anna Lund",
+    "email": "anna.lund@example.com",
+    "orderNumber": "48152",
+    "subject": "Manglende pakke",
+    "message": "Hej NordLiving. Min lampe skulle være kommet i går, men jeg har ikke modtaget pakken. Kan I se, hvor den er? Venlig hilsen Anna",
+    "category": "Ordre",
+    "priority": "medium",
+    "status": "new",
+    "receivedAt": "2026-12-14T17:23:00+01:00",
+    "reply": "",
+    "orderDetails": "1 stk. pendel i messing. Afsendt med pakkepost.",
+    "history": "Anna spurgte tidligere til lampens mål.",
+    "suggestion": {
+      "summary": "Anna mangler sin messingpendel, som skulle være kommet i går.",
+      "category": "Levering",
+      "priority": "high",
+      "draft": "Kære Anna,\n\nJeg beklager, at din pendel ikke kom som forventet i går.\n\nJeg tjekker den seneste scanning af pakken og kontakter transportøren, hvis der mangler en opdatering. Jeg vender tilbage, når jeg ved mere om leveringen.\n\nMed venlig hilsen\nNordLiving Kundeservice",
+      "reason": "Pakken er afsendt, så sagen handler om levering. Den forventede leveringsdag er passeret, og kunden mangler en status. Derfor bør sagen følges op hurtigt.",
+      "guidelineIds": [
+        "GL-1",
+        "GL-6"
+      ],
+      "warning": "Tjek den seneste scanning, før du oplyser en ny leveringsdato."
+    }
+  },
+  {
+    "id": "NL-1043",
+    "customerName": "Jonas Holm",
+    "email": "jonas.holm@example.com",
+    "orderNumber": "48176",
+    "subject": "Ombytning af lampe",
+    "message": "Kan jeg bytte min lampe til en anden farve?",
+    "category": "Retur",
+    "priority": "low",
+    "status": "open",
+    "receivedAt": "2026-12-14T19:41:00+01:00",
+    "reply": "",
+    "orderDetails": "1 stk. bordlampe i sort.",
+    "history": "Ingen tidligere henvendelser.",
+    "suggestion": {
+      "summary": "Jonas ønsker at bytte sin sorte bordlampe til en anden farve.",
+      "category": "Retur",
+      "priority": "low",
+      "draft": "Kære Jonas,\n\nTak for din besked. Jeg hjælper dig gerne med at undersøge, om du kan bytte din sorte bordlampe.\n\nHvilken farve ønsker du i stedet? Så kan jeg tjekke lageret og vilkårene for ombytning og fortælle dig, hvordan du kommer videre.\n\nMed venlig hilsen\nNordLiving Kundeservice",
+      "reason": "Ombytning hører under retur. Kunden spørger til mulighederne og nævner hverken en fejl ved lampen eller en kort frist.",
+      "guidelineIds": [
+        "GL-3"
+      ]
+    }
+  },
+  {
+    "id": "NL-1044",
+    "customerName": "Maja Holm",
+    "email": "maja.holm@example.com",
+    "orderNumber": "48179",
+    "subject": "Revne i spisebordets bordplade",
+    "message": "Da vi pakkede bordet ud, opdagede vi en revne fra kanten ind til det ene ben. Emballagen er også trykket. Hvilke billeder skal I bruge?",
+    "category": "Reklamation",
+    "priority": "high",
+    "status": "new",
+    "receivedAt": "2026-12-14T21:15:00+01:00",
+    "reply": "",
+    "orderDetails": "Spisebord i olieret eg, 180 cm.",
+    "history": "Ingen tidligere henvendelser.",
+    "suggestion": {
+      "summary": "Maja har modtaget et spisebord med en revne ved benet og trykskader på emballagen.",
+      "category": "Reklamation",
+      "priority": "high",
+      "draft": "Kære Maja,\n\nJeg beklager, at dit nye spisebord er kommet frem med en revne i bordpladen.\n\nSend gerne et billede af hele bordpladen og et nærbillede af revnen ved benet. Vi har også brug for billeder af den beskadigede emballage og varens mærkat.\n\nNår vi har billederne, kan vi vurdere skaden og kontakte dig om næste skridt.\n\nMed venlig hilsen\nNordLiving Kundeservice",
+      "reason": "En synlig skade ved modtagelsen er en reklamation. Revnen går hen til et bordben og kan påvirke brugen af bordet, så sagen bør vurderes hurtigt.",
+      "guidelineIds": [
+        "GL-2",
+        "GL-6"
+      ],
+      "warning": "Få løsningen bekræftet, før du tilbyder et nyt bord."
+    }
+  },
+  {
+    "id": "NL-1045",
+    "customerName": "Emil Møller",
+    "email": "emil.moeller@example.com",
+    "orderNumber": "48181",
+    "subject": "Forkert leveringsadresse",
+    "message": "Min gamle adresse står på bekræftelsen. Kan I nå at stoppe forsendelsen?",
+    "category": "Ordre",
+    "priority": "high",
+    "status": "open",
+    "receivedAt": "2026-12-14T10:12:00+01:00",
+    "reply": "",
+    "orderDetails": "To grønne lænestole. Afventer afhentning på lageret.",
+    "history": "Kunden har tidligere bedt om levering efter kl. 16.",
+    "suggestion": {
+      "summary": "Emil vil stoppe en forsendelse af to lænestole til en gammel adresse.",
+      "category": "Ordre",
+      "priority": "low",
+      "draft": "Kære Emil,\n\nTak, fordi du gjorde os opmærksomme på den gamle adresse i ordrebekræftelsen.\n\nJeg undersøger straks med lageret, om vi kan nå at stoppe forsendelsen af dine to lænestole. Send gerne den ønskede leveringsadresse, så vi kan undersøge, om den kan ændres.\n\nJeg vender tilbage, så snart jeg har svar fra lageret.\n\nMed venlig hilsen\nNordLiving Kundeservice",
+      "reason": "Kunden ønsker at ændre adressen på en eksisterende ordre. Da stolene stadig står på lageret, kan adressen håndteres som en almindelig administrativ rettelse.",
+      "guidelineIds": [
+        "GL-4"
+      ],
+      "warning": "Kontrollér, om transportøren allerede har hentet stolene."
+    }
+  },
+  {
+    "id": "NL-1046",
+    "customerName": "Sara Berg",
+    "email": "sara.berg@example.com",
+    "orderNumber": "48184",
+    "subject": "Kan betrækket vaskes?",
+    "message": "Kan jeg vaske de aftagelige pudebetræk i maskinen, eller skal de renses?",
+    "category": "Produkt",
+    "priority": "low",
+    "status": "new",
+    "receivedAt": "2026-12-14T16:07:00+01:00",
+    "reply": "",
+    "orderDetails": "Modulsofa i sandfarvet hørblanding.",
+    "history": "Ingen tidligere henvendelser.",
+    "suggestion": {
+      "summary": "Sara spørger, om pudebetrækkene til modulsofaen kan maskinvaskes.",
+      "category": "Produkt",
+      "priority": "low",
+      "draft": "Kære Sara,\n\nTak for dit spørgsmål om pudebetrækkene til din modulsofa.\n\nJeg tjekker producentens plejevejledning for den sandfarvede hørblanding, så du får det rigtige råd om vask eller rens. Hvis der er et vaskemærke i betrækket, må du gerne sende et billede af det.\n\nMed venlig hilsen\nNordLiving Kundeservice",
+      "reason": "Spørgsmålet gælder vedligeholdelse af en bestemt stofvariant. Der er ikke meldt en skade eller en tidsfrist, så en almindelig produktforespørgsel kan afvente et præcist svar.",
+      "guidelineIds": [
+        "GL-5"
+      ]
+    }
+  },
+  {
+    "id": "NL-1047",
+    "customerName": "Anton Dahl",
+    "email": "anton.dahl@example.com",
+    "orderNumber": "48095",
+    "subject": "Kvittering til gave",
+    "message": "Kan jeg få et gavebevis uden pris?",
+    "category": "Andet",
+    "priority": "low",
+    "status": "closed",
+    "receivedAt": "2026-12-10T09:18:00+01:00",
+    "reply": "Hej Anton. Jeg har sendt et byttebevis uden pris til din e-mail.",
+    "orderDetails": "Keramikvase, blå, 24 cm.",
+    "history": "Ingen tidligere henvendelser."
+  },
+  {
+    "id": "NL-1050",
+    "customerName": "Alma Bruun",
+    "email": "alma.bruun@example.com",
+    "orderNumber": "47991",
+    "subject": "Manglende skrue til sengebord",
+    "message": "Der mangler en skrue til skuffen. Kan I sende en ny?",
+    "category": "Reklamation",
+    "priority": "medium",
+    "status": "closed",
+    "receivedAt": "2026-12-08T11:35:00+01:00",
+    "reply": "Hej Alma. Vi har sendt et nyt beslagsæt til dig.",
+    "orderDetails": "Sengebord i valnød.",
+    "history": "Monteringsvejledningen er sendt på mail."
+  },
+  {
+    "id": "NL-1051",
+    "customerName": "Lucas Kjær",
+    "email": "lucas.kjaer@example.com",
+    "orderNumber": "48186",
+    "subject": "Tilføj en ekstra stol",
+    "message": "Jeg bestilte tre stole, men skal bruge fire. Kan den sidste komme med samme levering?",
+    "category": "Ordre",
+    "priority": "medium",
+    "status": "new",
+    "receivedAt": "2026-12-14T22:48:00+01:00",
+    "reply": "",
+    "orderDetails": "Tre spisebordsstole i eg.",
+    "history": "Ingen tidligere henvendelser.",
+    "suggestion": {
+      "summary": "Lucas ønsker en fjerde egetræsstol på samme levering som de tre bestilte.",
+      "category": "Ordre",
+      "priority": "medium",
+      "draft": "Kære Lucas,\n\nTak for din besked om at tilføje en ekstra spisebordsstol til din ordre.\n\nVi kan levere den fjerde stol sammen med de tre andre. Jeg undersøger merprisen og sender dig det samlede beløb til godkendelse, før vi ændrer ordren.\n\nMed venlig hilsen\nNordLiving Kundeservice",
+      "reason": "Antallet på en eksisterende ordre skal ændres. Det kræver afklaring inden pakning, men kunden har ikke oplyst en bestemt leveringsfrist.",
+      "guidelineIds": [
+        "GL-4"
+      ]
+    }
+  }
+]

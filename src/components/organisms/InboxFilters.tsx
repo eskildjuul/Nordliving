@@ -2,7 +2,7 @@ import Select from '../atoms/Select'
 import FormField from '../molecules/FormField'
 import SearchField from '../molecules/SearchField'
 
-import { categories, priorities, statuses } from '../../inquiryOptions'
+import { categories, priorities, activeStatuses } from '../../inquiryOptions'
 
 interface InboxFiltersProps {
   search: string
@@ -36,7 +36,7 @@ function InboxFilters({
           <Select
             id="filter-status"
             value={status}
-            options={[all, ...statuses]}
+            options={[all, ...activeStatuses]}
             onChange={onStatus}
           />
         </FormField>

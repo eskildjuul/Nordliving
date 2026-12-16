@@ -7,7 +7,19 @@
   display: grid;
   gap: $spacing-16;
 
+  &__summary,
+  &__warning {
+    display: grid;
+    gap: $spacing-8;
+    line-height: 1.5;
+
+    h3 {
+      font-size: $font-size-body;
+    }
+  }
+
   &__text {
+    min-height: 300px;
     width: 100%;
     padding: $spacing-12;
     resize: vertical;
@@ -25,6 +37,9 @@
   &__actions {
     display: flex;
     flex-wrap: wrap;
+    justify-content: space-between;
+    padding-top: $spacing-16;
+    border-top: $border-width solid $color-accent;
     gap: $spacing-12;
   }
 
@@ -39,8 +54,15 @@
   }
 
   &__warning {
-    display: flex;
-    gap: $spacing-8;
+    padding: $spacing-12;
+    border-radius: $radius-medium;
+    background: $color-priority-medium-surface;
     color: $color-priority-medium;
+
+    h3 {
+      display: flex;
+      align-items: center;
+      gap: $spacing-8;
+    }
   }
 }

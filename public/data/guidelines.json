@@ -1,0 +1,38 @@
+[
+  {
+    "id": "GL-1",
+    "category": "Levering",
+    "title": "Levering",
+    "description": "Tjek seneste scanning for hver pakke. Kontakt transportøren ved manglende opdateringer. Aftal opfølgning med kunden. Lov kun bekræftede leveringsdatoer."
+  },
+  {
+    "id": "GL-2",
+    "category": "Reklamation",
+    "title": "Reklamation",
+    "description": "Notér skadens omfang. Bed ved behov om billeder af skaden, emballagen og varens mærkat. Få løsningen bekræftet af den ansvarlige medarbejder."
+  },
+  {
+    "id": "GL-3",
+    "category": "Retur",
+    "title": "Retur og ombytning",
+    "description": "Tjek købsdato, returvilkår og lagerstatus. Afklar, om store varer skal afhentes. Oplys den bekræftede pris inden bestilling."
+  },
+  {
+    "id": "GL-4",
+    "category": "Ordre",
+    "title": "Ordreændringer",
+    "description": "Tjek straks, om ordren er pakket eller afsendt. Lov først ændret adresse, antal eller samlet levering, når lageret har bekræftet det."
+  },
+  {
+    "id": "GL-5",
+    "category": "Produkt",
+    "title": "Produktspørgsmål",
+    "description": "Find den præcise variant. Brug producentens mål og plejevejledning. Spørg produktteamet, hvis oplysninger mangler."
+  },
+  {
+    "id": "GL-6",
+    "category": "Andet",
+    "title": "Kommunikation",
+    "description": "Indled med “Kære [fornavn],”. Anerkend kundens situation, svar venligt og konkret, og forklar næste skridt i korte afsnit. Undgå interne forkortelser. Bed aldrig om fulde kortoplysninger. Afslut med “Med venlig hilsen” og “NordLiving Kundeservice” på hver sin linje."
+  }
+]

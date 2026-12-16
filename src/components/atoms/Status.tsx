@@ -3,6 +3,7 @@ import Icon from './Icon'
 
 interface StatusProps {
   status: InquiryStatus
+  indicatorOnly?: boolean
 }
 
 const labels = {
@@ -11,11 +12,11 @@ const labels = {
   closed: 'Afsluttet',
 }
 
-function Status({ status }: StatusProps) {
+function Status({ status, indicatorOnly }: StatusProps) {
   return (
     <span className={`status status--${status}`}>
       {status === 'closed' && <Icon name="check" size="small" />}
-      {labels[status]}
+      {!indicatorOnly && labels[status]}
     </span>
   )
 }
