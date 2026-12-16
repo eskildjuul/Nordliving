@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
-import Header from '../components/organisms/Header'
-import Button from '../components/atoms/Button'
+import Header from '../components/Header'
+import Button from '../components/Button'
 
 interface InquiryLayoutProps {
   employeeNumber: string

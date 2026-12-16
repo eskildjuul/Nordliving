@@ -1,0 +1,124 @@
+@use './tokens' as *;
+
+.stat-card {
+  background-color: $color-surface;
+  border: $border-width solid $color-border;
+  border-radius: $radius-large;
+  padding: $spacing-16;
+
+  &__label {
+    color: $color-text-secondary;
+    font-size: $font-size-label;
+    font-weight: $font-weight-label;
+  }
+
+  &__row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: $spacing-8;
+  }
+
+  &__indicator {
+    display: flex;
+    color: $color-text-secondary;
+  }
+
+  &__value {
+    color: $color-primary;
+    font-size: $font-size-h1;
+    font-weight: $font-weight-heading;
+  }
+}
+
+.inquiry-row {
+  position: relative;
+
+  th,
+  td {
+    text-align: left;
+    padding: $spacing-12;
+    border-top: $border-width solid $color-border;
+  }
+
+  &:hover,
+  &:focus-within {
+    background-color: $color-background;
+  }
+
+  &__button {
+    border: none;
+    padding: 0;
+    background: transparent;
+    color: $color-primary;
+    font-weight: $font-weight-heading;
+    cursor: pointer;
+
+    // Udvid knappens klikområde til hele rækken.
+    &::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+    }
+
+    &:focus-visible {
+      outline: 2px solid currentColor;
+      outline-offset: $spacing-4;
+    }
+  }
+}
+
+.inbox-overview {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+  gap: $spacing-16;
+}
+
+.inquiry-table {
+  min-width: 0;
+  overflow-x: auto;
+
+  &__table {
+    width: 100%;
+    border-collapse: collapse;
+    white-space: nowrap;
+
+    thead th {
+      padding: $spacing-12;
+      text-align: left;
+      color: $color-text-secondary;
+      font-size: $font-size-label;
+    }
+  }
+}
+
+.inbox-filters {
+  display: grid;
+  gap: $spacing-12;
+
+  &__fields {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr));
+    gap: $spacing-12;
+  }
+}
+
+.inbox-page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: $spacing-16;
+
+  &__intro {
+    color: $color-text-secondary;
+  }
+
+  &__card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: $spacing-24;
+    background: $color-surface;
+    border: $border-width solid $color-border;
+    border-radius: $radius-large;
+    padding: $spacing-16;
+  }
+}

@@ -1,10 +1,10 @@
 import { useEffect, useState } from 'react'
 import { canSendReply } from '../utils/canSendReply'
 import InquiryLayout from '../templates/InquiryLayout'
-import CustomerDetails from '../components/organisms/CustomerDetails'
-import InquiryDetails from '../components/organisms/InquiryDetails'
-import ReplyEditor from '../components/organisms/ReplyEditor'
-import AIAssistancePanel from '../components/organisms/AIAssistancePanel'
+import CustomerDetails from '../components/CustomerDetails'
+import InquiryDetails from '../components/InquiryDetails'
+import ReplyEditor from '../components/ReplyEditor'
+import AIAssistancePanel from '../components/AIAssistancePanel'
 import type { AISuggestion, Inquiry, Guideline } from '../types/inquiry'
 
 interface InquiryPageProps {

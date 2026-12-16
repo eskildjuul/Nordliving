@@ -1,0 +1,68 @@
+@use './tokens' as *;
+
+.ai-assistance-panel {
+  padding: $spacing-16;
+  border-radius: $radius-large;
+  background: $color-ai-surface;
+  display: grid;
+  gap: $spacing-16;
+
+  &__summary,
+  &__warning {
+    display: grid;
+    gap: $spacing-8;
+    line-height: 1.5;
+
+    h3 {
+      font-size: $font-size-body;
+    }
+  }
+
+  &__text {
+    min-height: 300px;
+    width: 100%;
+    padding: $spacing-12;
+    resize: vertical;
+    border: $border-width solid $color-border;
+    border-radius: $radius-medium;
+    background: $color-surface;
+    color: $color-text-primary;
+
+    &:focus {
+      outline: 2px solid $color-primary;
+      outline-offset: 2px;
+    }
+  }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding-top: $spacing-16;
+    border-top: $border-width solid $color-accent;
+    gap: $spacing-12;
+  }
+
+  &__fields {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 160px), 1fr));
+    gap: $spacing-12;
+  }
+
+  &__notice {
+    color: $color-ai-primary;
+  }
+
+  &__warning {
+    padding: $spacing-12;
+    border-radius: $radius-medium;
+    background: $color-priority-medium-surface;
+    color: $color-priority-medium;
+
+    h3 {
+      display: flex;
+      align-items: center;
+      gap: $spacing-8;
+    }
+  }
+}

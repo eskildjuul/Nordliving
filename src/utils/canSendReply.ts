@@ -1,4 +1,4 @@
-import { categories, priorities } from '../inquiryOptions'
+import { categories, priorities } from '../config/inquiryOptions'
 import type { Inquiry } from '../types/inquiry'
 
 export function canSendReply(inquiry: Inquiry) {

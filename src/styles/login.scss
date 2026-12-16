@@ -1,0 +1,29 @@
+@use './tokens' as *;
+
+.login-form {
+  display: grid;
+  gap: $spacing-16;
+  max-width: 400px;
+  padding: $spacing-16;
+  background: $color-surface;
+  border: $border-width solid $color-border;
+  border-radius: $radius-large;
+
+  > h2,
+  > p {
+    text-align: center;
+  }
+
+  &__date {
+    color: $color-text-secondary;
+  }
+}
+
+.login-page .login-form {
+  padding: $spacing-32;
+  gap: $spacing-24;
+
+  h2 {
+    color: $color-primary;
+  }
+}

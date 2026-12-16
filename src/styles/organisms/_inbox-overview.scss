@@ -1,7 +1,0 @@
-@use '../tokens' as *;
-
-.inbox-overview {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
-  gap: $spacing-16;
-}

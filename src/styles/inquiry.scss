@@ -1,0 +1,109 @@
+@use './tokens' as *;
+
+.customer-details {
+  display: grid;
+  gap: $spacing-12;
+  overflow-wrap: anywhere;
+  color: $color-text-primary;
+}
+
+.inquiry-details {
+  display: grid;
+  gap: $spacing-16;
+
+  &__meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $spacing-16;
+    align-items: center;
+  }
+
+  &__waiting {
+    color: $color-text-secondary;
+  }
+
+  &__hint {
+    color: $color-text-secondary;
+    font-size: $font-size-label;
+  }
+
+  &__fields {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 160px), 1fr));
+    gap: $spacing-12;
+  }
+
+  &__message {
+    display: grid;
+    gap: $spacing-8;
+    margin-top: $spacing-8;
+    padding: $spacing-16;
+    background: $color-background;
+    border-radius: $radius-medium;
+
+    p {
+      white-space: pre-wrap;
+    }
+
+    overflow-wrap: anywhere;
+    line-height: 1.5;
+  }
+}
+
+.reply-editor {
+  display: grid;
+  gap: $spacing-16;
+
+  &__hint {
+    color: $color-text-secondary;
+    font-size: $font-size-label;
+  }
+
+  &__confirmation {
+    display: flex;
+    align-items: center;
+    gap: $spacing-8;
+    color: $color-success;
+  }
+
+  &__text {
+    min-height: 240px;
+    width: 100%;
+    padding: $spacing-12;
+    resize: vertical;
+    border: $border-width solid $color-border;
+    border-radius: $radius-medium;
+    background: $color-surface;
+    color: $color-text-primary;
+
+    &:focus {
+      outline: 2px solid $color-primary;
+      outline-offset: 2px;
+    }
+  }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: $spacing-12;
+  }
+}
+
+.inquiry-page {
+  display: grid;
+  gap: $spacing-16;
+
+  .inquiry-details,
+  &__card {
+    padding: $spacing-16;
+    border: $border-width solid $color-border;
+    border-radius: $radius-large;
+    background: $color-surface;
+  }
+
+  &__feedback {
+    margin-top: $spacing-12;
+    color: $color-text-secondary;
+  }
+}

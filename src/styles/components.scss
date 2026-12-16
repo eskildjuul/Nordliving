@@ -1,0 +1,258 @@
+@use './tokens' as *;
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: $spacing-8;
+  height: $button-height;
+  padding: 0 $spacing-16;
+  border: $border-width solid transparent;
+  border-radius: $radius-medium;
+  color: $color-surface;
+  font-weight: $font-weight-label;
+  cursor: pointer;
+
+  &--primary {
+    background-color: $color-primary;
+
+    &:enabled:hover {
+      background-color: $color-primary-hover;
+    }
+  }
+
+  &--secondary {
+    background-color: $color-surface;
+    border-color: $color-primary;
+    color: $color-primary;
+
+    &:enabled:hover {
+      background-color: $color-accent;
+    }
+  }
+
+  &--ai {
+    background-color: $color-ai-primary;
+
+    &:enabled:hover {
+      background-color: $color-primary;
+    }
+  }
+
+  &:focus-visible {
+    outline: 2px solid $color-primary;
+    outline-offset: 2px;
+  }
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+
+.input {
+  width: 100%;
+  height: $input-height;
+  padding: 0 $spacing-12;
+  border: $border-width solid $color-border;
+  border-radius: $radius-medium;
+  background-color: $color-surface;
+  color: $color-text-primary;
+
+  &:focus {
+    outline: 2px solid $color-primary;
+    outline-offset: 2px;
+  }
+
+  &:disabled {
+    background-color: $color-background;
+    color: $color-text-secondary;
+    cursor: not-allowed;
+  }
+
+  &--error {
+    border-color: $color-priority-high;
+  }
+
+  &__message {
+    color: $color-priority-high;
+    font-size: $font-size-label;
+  }
+}
+
+.select {
+  position: relative;
+  width: 100%;
+
+  &__field {
+    appearance: none;
+    display: block;
+    width: 100%;
+    height: $input-height;
+    padding: 0 $spacing-12;
+    padding-right: $spacing-24 + $spacing-12;
+    border: $border-width solid $color-border;
+    border-radius: $radius-medium;
+    background-color: $color-surface;
+    color: $color-text-primary;
+
+    &:focus {
+      outline: 2px solid $color-primary;
+      outline-offset: 2px;
+    }
+
+    &:disabled {
+      background-color: $color-background;
+      color: $color-text-secondary;
+      cursor: not-allowed;
+    }
+  }
+
+  .icon {
+    position: absolute;
+    top: 50%;
+    right: $spacing-12;
+    transform: translateY(-50%);
+    pointer-events: none;
+  }
+
+  &__field:disabled + .icon {
+    color: $color-text-secondary;
+  }
+}
+
+.priority-badge {
+  display: inline-flex;
+  align-items: center;
+  height: 28px;
+  padding: 0 $spacing-12;
+  border-radius: $radius-full;
+  font-size: $font-size-label;
+  font-weight: $font-weight-label;
+
+  &--high {
+    background-color: $color-priority-high-surface;
+    color: $color-priority-high;
+  }
+
+  &--medium {
+    background-color: $color-priority-medium-surface;
+    color: $color-priority-medium;
+  }
+
+  &--low {
+    background-color: $color-priority-low-surface;
+    color: $color-priority-low;
+  }
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: $spacing-8;
+  color: $color-text-secondary;
+
+  &--new::before,
+  &--open::before {
+    content: '';
+    width: 8px;
+    height: 8px;
+    border-radius: $radius-full;
+  }
+
+  &--new::before {
+    background-color: $color-status-new;
+  }
+
+  &--open::before {
+    border: $border-width solid currentColor;
+  }
+}
+
+.icon {
+  flex-shrink: 0;
+
+  &--small {
+    width: $icon-small;
+    height: $icon-small;
+  }
+
+  &--medium {
+    width: $icon-medium;
+    height: $icon-medium;
+  }
+
+  &--large {
+    width: $icon-large;
+    height: $icon-large;
+  }
+}
+
+.search-field {
+  position: relative;
+
+  &__label {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+
+  .icon {
+    position: absolute;
+    left: $spacing-12;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+    color: $color-text-secondary;
+  }
+
+  .input {
+    padding-left: $input-height;
+  }
+}
+
+.form-field {
+  display: grid;
+  gap: $spacing-8;
+
+  &__error {
+    margin-left: $spacing-8;
+    color: $color-priority-high;
+  }
+}
+
+.accordion {
+  background-color: $color-surface;
+  border: $border-width solid $color-border;
+  border-radius: $radius-medium;
+
+  &__button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: $spacing-8;
+    width: 100%;
+    padding: $spacing-16;
+    text-align: left;
+    color: $color-primary;
+    font-weight: $font-weight-heading;
+    border: none;
+    background: transparent;
+    border-radius: inherit;
+    cursor: pointer;
+
+    &:focus-visible {
+      outline: 2px solid currentColor;
+    }
+
+    &[aria-expanded='true'] .icon {
+      transform: rotate(180deg);
+    }
+  }
+
+  &__content {
+    padding: 0 $spacing-16 $spacing-16;
+  }
+}

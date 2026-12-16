@@ -1,4 +1,4 @@
-import { categories, priorities, statuses } from '../inquiryOptions'
+import { categories, priorities, statuses } from '../config/inquiryOptions'
 import type { Inquiry } from '../types/inquiry'
 
 export async function loadInquiryData(): Promise<Inquiry[]> {

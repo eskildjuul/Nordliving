@@ -1,40 +1,9 @@
 @use './base';
-
-// Atoms
-@use './atoms/button';
-@use './atoms/input';
-@use './atoms/select';
-@use './atoms/priority-badge';
-@use './atoms/status';
-@use './atoms/icon';
-
-// Molecules
-@use './molecules/search-field';
-@use './molecules/form-field';
-@use './molecules/stat-card';
-@use './molecules/nav-item';
-@use './molecules/inquiry-row';
-@use './molecules/accordion';
-
-// Organisms
-@use './organisms/header';
-@use './organisms/sidebar';
-@use './organisms/login-form';
-@use './organisms/inbox-overview';
-@use './organisms/inquiry-table';
-@use './organisms/inbox-filters';
-@use './organisms/customer-details';
-@use './organisms/inquiry-details';
-@use './organisms/reply-editor';
-@use './organisms/ai-assistance-panel';
-
-// Templates
-@use './templates/login-layout';
-@use './templates/dashboard-layout';
-@use './templates/inquiry-layout';
-
-// Pages
-@use './pages/login-page';
-@use './pages/inbox-page';
-@use './pages/inquiry-page';
-@use './pages/component-preview';
+@use './components';
+@use './header';
+@use './sidebar';
+@use './login';
+@use './inbox';
+@use './inquiry';
+@use './ai';
+@use './layout';

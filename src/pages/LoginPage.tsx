@@ -1,5 +1,5 @@
 import LoginLayout from '../templates/LoginLayout'
-import LoginForm from '../components/organisms/LoginForm'
+import LoginForm from '../components/LoginForm'
 
 interface LoginPageProps {
   onLogin: (employeeNumber: string) => void
